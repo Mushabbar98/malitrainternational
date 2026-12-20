@@ -1,0 +1,2454 @@
+{
+ "products": [
+  {
+   "article": "SW-001",
+   "name": "Track Suit — White / Black / Red",
+   "slug": "track-suit-white-black-red",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/eca480b192.jpg",
+   "detail": "White / Black / Red"
+  },
+  {
+   "article": "SW-002",
+   "name": "Track Suit — Blue / Red / White",
+   "slug": "track-suit-blue-red-white",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/c3c567180b.jpg",
+   "detail": "Blue / Red / White"
+  },
+  {
+   "article": "SW-003",
+   "name": "Track Suit — Green / Gold / White",
+   "slug": "track-suit-green-gold-white",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/dd821b3f81.jpg",
+   "detail": "Green / Gold / White"
+  },
+  {
+   "article": "SW-004",
+   "name": "Track Suit — Green / Black",
+   "slug": "track-suit-green-black",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/d9870ce228.jpg",
+   "detail": "Green / Black"
+  },
+  {
+   "article": "SW-005",
+   "name": "Track Suit — Yellow / Black",
+   "slug": "track-suit-yellow-black",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/363de5d619.jpg",
+   "detail": "Yellow / Black"
+  },
+  {
+   "article": "SW-006",
+   "name": "Track Suit — Sky Blue / Navy",
+   "slug": "track-suit-sky-blue-navy",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/2b1470124f.jpg",
+   "detail": "Sky Blue / Navy"
+  },
+  {
+   "article": "SW-007",
+   "name": "Track Suit — Red / Black",
+   "slug": "track-suit-red-black",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/e494b5fb3a.jpg",
+   "detail": "Red / Black"
+  },
+  {
+   "article": "SW-008",
+   "name": "Track Suit — Navy / Turquoise",
+   "slug": "track-suit-navy-turquoise",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/ec16f47419.jpg",
+   "detail": "Navy / Turquoise"
+  },
+  {
+   "article": "SW-009",
+   "name": "Track Suit — Charcoal / Teal",
+   "slug": "track-suit-charcoal-teal",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/60b0b0a1a9.jpg",
+   "detail": "Charcoal / Teal"
+  },
+  {
+   "article": "SW-010",
+   "name": "Track Suit — Black / Gold",
+   "slug": "track-suit-black-gold",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/dfc33a4533.jpg",
+   "detail": "Black / Gold"
+  },
+  {
+   "article": "SW-011",
+   "name": "Track Suit — Green / Navy",
+   "slug": "track-suit-green-navy",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/7d0786b3af.jpg",
+   "detail": "Green / Navy"
+  },
+  {
+   "article": "SW-012",
+   "name": "Track Suit — Red / Blue / White",
+   "slug": "track-suit-red-blue-white",
+   "section": "sportswear",
+   "category": "track-suits",
+   "cat_id": "tracksuits",
+   "image": "images/b67cb9bf59.jpg",
+   "detail": "Red / Blue / White"
+  },
+  {
+   "article": "SW-013",
+   "name": "Pullover Hoodie — White / Navy",
+   "slug": "pullover-hoodie-white-navy",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/f4fd326a44.jpg",
+   "detail": "White / Navy"
+  },
+  {
+   "article": "SW-014",
+   "name": "Full-Zip Hoodie — Orange / Navy",
+   "slug": "full-zip-hoodie-orange-navy",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/291e3f932c.jpg",
+   "detail": "Orange / Navy"
+  },
+  {
+   "article": "SW-015",
+   "name": "Youth Pullover Hoodie",
+   "slug": "youth-pullover-hoodie",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/4697b777de.jpg",
+   "detail": "Royal Blue / White"
+  },
+  {
+   "article": "SW-016",
+   "name": "Pullover Hoodie — Grey / Navy",
+   "slug": "pullover-hoodie-grey-navy",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/f7c6b87d68.jpg",
+   "detail": "Grey / Navy"
+  },
+  {
+   "article": "SW-017",
+   "name": "Pullover Hoodie — Grey / Orange",
+   "slug": "pullover-hoodie-grey-orange",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/69d2f46f84.jpg",
+   "detail": "Grey / Orange"
+  },
+  {
+   "article": "SW-018",
+   "name": "Full-Zip Hoodie — Royal Blue / Charcoal",
+   "slug": "full-zip-hoodie-royal-blue-charcoal",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/bf99675514.jpg",
+   "detail": "Royal Blue / Charcoal"
+  },
+  {
+   "article": "SW-019",
+   "name": "Pullover Hoodie — Royal Blue",
+   "slug": "pullover-hoodie-royal-blue",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/95ce7c9920.jpg",
+   "detail": "Royal Blue"
+  },
+  {
+   "article": "SW-020",
+   "name": "Pullover Hoodie — Red",
+   "slug": "pullover-hoodie-red",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/ba1a1c55ec.jpg",
+   "detail": "Red"
+  },
+  {
+   "article": "SW-021",
+   "name": "Pullover Hoodie — Grey",
+   "slug": "pullover-hoodie-grey",
+   "section": "sportswear",
+   "category": "hoodies",
+   "cat_id": "hoodies",
+   "image": "images/9d33e643ac.jpg",
+   "detail": "Grey"
+  },
+  {
+   "article": "SW-022",
+   "name": "Fleece Vest — Pink, Black Trim",
+   "slug": "fleece-vest-pink-black-trim",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/d36937e657.jpg",
+   "detail": "Pink, Black Trim"
+  },
+  {
+   "article": "SW-023",
+   "name": "Fleece Vest — Brown",
+   "slug": "fleece-vest-brown",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/28caa77b5d.jpg",
+   "detail": "Brown"
+  },
+  {
+   "article": "SW-024",
+   "name": "Fleece Vest — Black",
+   "slug": "fleece-vest-black",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/a91ff1a0fa.jpg",
+   "detail": "Black"
+  },
+  {
+   "article": "SW-025",
+   "name": "Fleece Vest — Light Blue / Grey",
+   "slug": "fleece-vest-light-blue-grey",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/6a896fd7a9.jpg",
+   "detail": "Light Blue / Grey"
+  },
+  {
+   "article": "SW-026",
+   "name": "Fleece Jacket — Grey, Zip Pocket",
+   "slug": "fleece-jacket-grey-zip-pocket",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/569772931e.jpg",
+   "detail": "Grey, Zip Pocket"
+  },
+  {
+   "article": "SW-027",
+   "name": "Fleece Jacket — Navy / Grey",
+   "slug": "fleece-jacket-navy-grey",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/d6877ccbae.jpg",
+   "detail": "Navy / Grey"
+  },
+  {
+   "article": "SW-028",
+   "name": "Fleece Pullover",
+   "slug": "fleece-pullover",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/a66c4b007b.jpg",
+   "detail": "Black / Grey, Quarter-Zip"
+  },
+  {
+   "article": "SW-029",
+   "name": "Fleece Jacket — Blue / Black",
+   "slug": "fleece-jacket-blue-black",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/15771d7d93.jpg",
+   "detail": "Blue / Black"
+  },
+  {
+   "article": "SW-030",
+   "name": "Fleece Jacket — Red / Black",
+   "slug": "fleece-jacket-red-black",
+   "section": "sportswear",
+   "category": "fleece-jackets-and-vests",
+   "cat_id": "fleece",
+   "image": "images/cede568d7d.jpg",
+   "detail": "Red / Black"
+  },
+  {
+   "article": "SW-031",
+   "name": "Technical Shell Jacket",
+   "slug": "technical-shell-jacket",
+   "section": "sportswear",
+   "category": "other-jackets",
+   "cat_id": "other-jackets",
+   "image": "images/842f4d5e72.jpg",
+   "detail": "Blue / Navy, Hooded"
+  },
+  {
+   "article": "SW-032",
+   "name": "Windbreaker",
+   "slug": "windbreaker",
+   "section": "sportswear",
+   "category": "other-jackets",
+   "cat_id": "other-jackets",
+   "image": "images/bf76228ffb.jpg",
+   "detail": "Black"
+  },
+  {
+   "article": "SW-033",
+   "name": "Rain Jacket",
+   "slug": "rain-jacket",
+   "section": "sportswear",
+   "category": "other-jackets",
+   "cat_id": "other-jackets",
+   "image": "images/9de6bdd54d.jpg",
+   "detail": "Yellow"
+  },
+  {
+   "article": "SW-034",
+   "name": "Softshell Jacket",
+   "slug": "softshell-jacket",
+   "section": "sportswear",
+   "category": "other-jackets",
+   "cat_id": "other-jackets",
+   "image": "images/bfc591b790.jpg",
+   "detail": "Grey"
+  },
+  {
+   "article": "SW-035",
+   "name": "Hi-Vis Safety Jacket",
+   "slug": "hi-vis-safety-jacket",
+   "section": "sportswear",
+   "category": "other-jackets",
+   "cat_id": "other-jackets",
+   "image": "images/af729cda0b.jpg",
+   "detail": "Yellow"
+  },
+  {
+   "article": "SW-036",
+   "name": "Cordura Jacket — Red / Black / White",
+   "slug": "cordura-jacket-red-black-white",
+   "section": "sportswear",
+   "category": "cordura-jackets",
+   "cat_id": "cordura",
+   "image": "images/f7ff721332.jpg",
+   "detail": "Red / Black / White"
+  },
+  {
+   "article": "SW-037",
+   "name": "Cordura Jacket — Black / Blue",
+   "slug": "cordura-jacket-black-blue",
+   "section": "sportswear",
+   "category": "cordura-jackets",
+   "cat_id": "cordura",
+   "image": "images/cf6fd51a00.jpg",
+   "detail": "Black / Blue"
+  },
+  {
+   "article": "SW-038",
+   "name": "Cordura Jacket — Black / Grey",
+   "slug": "cordura-jacket-black-grey",
+   "section": "sportswear",
+   "category": "cordura-jackets",
+   "cat_id": "cordura",
+   "image": "images/ce7a53c403.jpg",
+   "detail": "Black / Grey"
+  },
+  {
+   "article": "SW-039",
+   "name": "Cordura Jacket — Blue / White / Grey",
+   "slug": "cordura-jacket-blue-white-grey",
+   "section": "sportswear",
+   "category": "cordura-jackets",
+   "cat_id": "cordura",
+   "image": "images/3379f6c2d4.jpg",
+   "detail": "Blue / White / Grey"
+  },
+  {
+   "article": "SW-040",
+   "name": "Cordura Jacket — Black, Red / White Piping",
+   "slug": "cordura-jacket-black-red-white-piping",
+   "section": "sportswear",
+   "category": "cordura-jackets",
+   "cat_id": "cordura",
+   "image": "images/7e6f449527.jpg",
+   "detail": "Black, Red / White Piping"
+  },
+  {
+   "article": "SW-041",
+   "name": "Cordura Jacket — Blue / White",
+   "slug": "cordura-jacket-blue-white",
+   "section": "sportswear",
+   "category": "cordura-jackets",
+   "cat_id": "cordura",
+   "image": "images/afd5093e36.jpg",
+   "detail": "Blue / White"
+  },
+  {
+   "article": "SW-042",
+   "name": "Soccer Kit — Navy / Red, Raglan Sleeve",
+   "slug": "soccer-kit-navy-red-raglan-sleeve",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/ec45a1161a.jpg",
+   "detail": "Navy / Red, Raglan Sleeve"
+  },
+  {
+   "article": "SW-043",
+   "name": "Soccer Kit — Blue, Number 10 Print",
+   "slug": "soccer-kit-blue-number-10-print",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/8c7c35c7e9.jpg",
+   "detail": "Blue, Number 10 Print"
+  },
+  {
+   "article": "SW-044",
+   "name": "Soccer Kit — White / Blue",
+   "slug": "soccer-kit-white-blue",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/6918f3b30b.jpg",
+   "detail": "White / Blue"
+  },
+  {
+   "article": "SW-045",
+   "name": "Soccer Kit — Red / White, Polo Collar",
+   "slug": "soccer-kit-red-white-polo-collar",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/8955e25810.jpg",
+   "detail": "Red / White, Polo Collar"
+  },
+  {
+   "article": "SW-046",
+   "name": "Soccer Kit — Blue / White, Mesh",
+   "slug": "soccer-kit-blue-white-mesh",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/2f1bd4fb4f.jpg",
+   "detail": "Blue / White, Mesh"
+  },
+  {
+   "article": "SW-047",
+   "name": "Soccer Kit — Gold / Blue, Red Collar",
+   "slug": "soccer-kit-gold-blue-red-collar",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/2d7fef12ce.jpg",
+   "detail": "Gold / Blue, Red Collar"
+  },
+  {
+   "article": "SW-048",
+   "name": "Soccer Kit — Black / Blue, Red Piping",
+   "slug": "soccer-kit-black-blue-red-piping",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/6009ecd425.jpg",
+   "detail": "Black / Blue, Red Piping"
+  },
+  {
+   "article": "SW-049",
+   "name": "Soccer Kit — Red / White, Blue Accent",
+   "slug": "soccer-kit-red-white-blue-accent",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/b06a62e63c.jpg",
+   "detail": "Red / White, Blue Accent"
+  },
+  {
+   "article": "SW-050",
+   "name": "Soccer Kit — Gold / Red / Blue",
+   "slug": "soccer-kit-gold-red-blue",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/5767d76610.jpg",
+   "detail": "Gold / Red / Blue"
+  },
+  {
+   "article": "SW-051",
+   "name": "Soccer Kit — Orange / White",
+   "slug": "soccer-kit-orange-white",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/7f0b45ad1b.jpg",
+   "detail": "Orange / White"
+  },
+  {
+   "article": "SW-052",
+   "name": "Soccer Kit — Navy / Red, Polo Collar",
+   "slug": "soccer-kit-navy-red-polo-collar",
+   "section": "sportswear",
+   "category": "soccer-uniforms",
+   "cat_id": "soccer",
+   "image": "images/83c68360e3.jpg",
+   "detail": "Navy / Red, Polo Collar"
+  },
+  {
+   "article": "SW-053",
+   "name": "Training Vest — Blue, Black Trim",
+   "slug": "training-vest-blue-black-trim",
+   "section": "sportswear",
+   "category": "training-vests",
+   "cat_id": "training-vests",
+   "image": "images/f14643438a.jpg",
+   "detail": "Blue, Black Trim"
+  },
+  {
+   "article": "SW-054",
+   "name": "Training Vest — Green, Black Trim",
+   "slug": "training-vest-green-black-trim",
+   "section": "sportswear",
+   "category": "training-vests",
+   "cat_id": "training-vests",
+   "image": "images/2bd148546b.jpg",
+   "detail": "Green, Black Trim"
+  },
+  {
+   "article": "SW-055",
+   "name": "Training Vest — Orange, Black Trim",
+   "slug": "training-vest-orange-black-trim",
+   "section": "sportswear",
+   "category": "training-vests",
+   "cat_id": "training-vests",
+   "image": "images/65bd6de777.jpg",
+   "detail": "Orange, Black Trim"
+  },
+  {
+   "article": "SW-056",
+   "name": "Training Vest — Black, Green Trim",
+   "slug": "training-vest-black-green-trim",
+   "section": "sportswear",
+   "category": "training-vests",
+   "cat_id": "training-vests",
+   "image": "images/0f11c1d3d1.jpg",
+   "detail": "Black, Green Trim"
+  },
+  {
+   "article": "SW-057",
+   "name": "Training Vest — Pink, Black Trim",
+   "slug": "training-vest-pink-black-trim",
+   "section": "sportswear",
+   "category": "training-vests",
+   "cat_id": "training-vests",
+   "image": "images/d0bf841422.jpg",
+   "detail": "Pink, Black Trim"
+  },
+  {
+   "article": "SW-058",
+   "name": "Training Vest — Teal, Black Trim",
+   "slug": "training-vest-teal-black-trim",
+   "section": "sportswear",
+   "category": "training-vests",
+   "cat_id": "training-vests",
+   "image": "images/e5cfeb1049.jpg",
+   "detail": "Teal, Black Trim"
+  },
+  {
+   "article": "SW-059",
+   "name": "Graphic T-Shirt",
+   "slug": "graphic-t-shirt",
+   "section": "sportswear",
+   "category": "t-shirts",
+   "cat_id": "tshirts",
+   "image": "images/36d35f0215.jpg",
+   "detail": "Maroon, \"Interstellar\" Print"
+  },
+  {
+   "article": "SW-060",
+   "name": "Long Sleeve Graphic Tee",
+   "slug": "long-sleeve-graphic-tee",
+   "section": "sportswear",
+   "category": "t-shirts",
+   "cat_id": "tshirts",
+   "image": "images/e23aa36012.jpg",
+   "detail": "White, \"Synthetic Beat Lab\" Print"
+  },
+  {
+   "article": "SW-061",
+   "name": "Long Sleeve T-Shirt",
+   "slug": "long-sleeve-t-shirt",
+   "section": "sportswear",
+   "category": "t-shirts",
+   "cat_id": "tshirts",
+   "image": "images/6f5a0aada0.jpg",
+   "detail": "Heather Grey"
+  },
+  {
+   "article": "SW-062",
+   "name": "Colour-Block T-Shirt",
+   "slug": "colour-block-t-shirt",
+   "section": "sportswear",
+   "category": "t-shirts",
+   "cat_id": "tshirts",
+   "image": "images/511da8f3c7.jpg",
+   "detail": "Grey / Black"
+  },
+  {
+   "article": "SW-063",
+   "name": "Striped Shoulder T-Shirt",
+   "slug": "striped-shoulder-t-shirt",
+   "section": "sportswear",
+   "category": "t-shirts",
+   "cat_id": "tshirts",
+   "image": "images/651346c565.jpg",
+   "detail": "Blue / White"
+  },
+  {
+   "article": "SW-064",
+   "name": "Ringer T-Shirt",
+   "slug": "ringer-t-shirt",
+   "section": "sportswear",
+   "category": "t-shirts",
+   "cat_id": "tshirts",
+   "image": "images/b99d3a1572.jpg",
+   "detail": "White / Red"
+  },
+  {
+   "article": "SW-065",
+   "name": "Classic T-Shirt",
+   "slug": "classic-t-shirt",
+   "section": "sportswear",
+   "category": "t-shirts",
+   "cat_id": "tshirts",
+   "image": "images/62f34cc354.jpg",
+   "detail": "Navy"
+  },
+  {
+   "article": "SW-066",
+   "name": "Tipped Polo — Red / Navy Trim, Plaid Placket",
+   "slug": "tipped-polo-red-navy-trim-plaid-placket",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/ea98353498.jpg",
+   "detail": "Red / Navy Trim, Plaid Placket"
+  },
+  {
+   "article": "SW-067",
+   "name": "Crest Polo",
+   "slug": "crest-polo",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/ebfc0cafc7.jpg",
+   "detail": "Peach, Woven Trim"
+  },
+  {
+   "article": "SW-068",
+   "name": "Tipped Polo — Blue / White Piping",
+   "slug": "tipped-polo-blue-white-piping",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/7996bc1ec6.jpg",
+   "detail": "Blue / White Piping"
+  },
+  {
+   "article": "SW-069",
+   "name": "Classic Polo",
+   "slug": "classic-polo",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/2884aff5cc.jpg",
+   "detail": "Black"
+  },
+  {
+   "article": "SW-070",
+   "name": "Utility Polo",
+   "slug": "utility-polo",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/3eae7cab5a.jpg",
+   "detail": "Blue, Chest Zip Pocket"
+  },
+  {
+   "article": "SW-071",
+   "name": "Quarter-Zip Polo",
+   "slug": "quarter-zip-polo",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/f14aea142e.jpg",
+   "detail": "Yellow / Khaki Colour-Block"
+  },
+  {
+   "article": "SW-072",
+   "name": "Accent Polo",
+   "slug": "accent-polo",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/9cdcc67ef9.jpg",
+   "detail": "White / Blue Stripe"
+  },
+  {
+   "article": "SW-073",
+   "name": "Raglan Polo",
+   "slug": "raglan-polo",
+   "section": "sportswear",
+   "category": "polo-shirts",
+   "cat_id": "polos",
+   "image": "images/1f8d7739c4.jpg",
+   "detail": "Grey / Green"
+  },
+  {
+   "article": "HB-001",
+   "name": "Naval Cap Badge — Crown & Anchor, Laurel Wreath",
+   "slug": "naval-cap-badge-crown-and-anchor-laurel-wreath",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/a4da325d0e.jpg",
+   "detail": "Crown & Anchor, Laurel Wreath"
+  },
+  {
+   "article": "HB-002",
+   "name": "RN Canada Cap Badge",
+   "slug": "rn-canada-cap-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/f4272fd898.jpg",
+   "detail": "Royal Navy Canada, Gold Bullion"
+  },
+  {
+   "article": "HB-003",
+   "name": "RRA Academy Badge",
+   "slug": "rra-academy-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/153f95f1a1.jpg",
+   "detail": "Rehabilitation Academy, Machine Embroidery"
+  },
+  {
+   "article": "HB-004",
+   "name": "Club Badge",
+   "slug": "club-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/4cd0fe3ed8.jpg",
+   "detail": "KY Golf, Crown & Laurel Wreath"
+  },
+  {
+   "article": "HB-005",
+   "name": "Star Plate Badge — Manners & Tradition, Gold & Silver",
+   "slug": "star-plate-badge-manners-and-tradition-gold-and-silver",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/ea8fcef12e.jpg",
+   "detail": "Manners & Tradition, Gold & Silver"
+  },
+  {
+   "article": "HB-006",
+   "name": "Naval Officer Badge",
+   "slug": "naval-officer-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/c0ed446f8f.jpg",
+   "detail": "Crown & Anchor, Gold Laurel"
+  },
+  {
+   "article": "HB-007",
+   "name": "Heraldic Blazer Badge",
+   "slug": "heraldic-blazer-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/fc94671747.jpg",
+   "detail": "Lucky Shield with Playing Cards"
+  },
+  {
+   "article": "HB-008",
+   "name": "Military Rank Badge",
+   "slug": "military-rank-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/e643e9b2dd.jpg",
+   "detail": "SEA No.5, Gold Laurel Wreath"
+  },
+  {
+   "article": "HB-009",
+   "name": "Cypher Shield Badge",
+   "slug": "cypher-shield-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/ba5c3af0a7.jpg",
+   "detail": "Royal Cypher, Purple & Gold"
+  },
+  {
+   "article": "HB-010",
+   "name": "Star Plate Badge — Ventotto 2005, Gold & Silver",
+   "slug": "star-plate-badge-ventotto-2005-gold-and-silver",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/b5b80c261a.jpg",
+   "detail": "Ventotto 2005, Gold & Silver"
+  },
+  {
+   "article": "HB-011",
+   "name": "Naval Cap Badge — Crown, Anchor & Crossed Laurel",
+   "slug": "naval-cap-badge-crown-anchor-and-crossed-laurel",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/98c8ed8e80.jpg",
+   "detail": "Crown, Anchor & Crossed Laurel"
+  },
+  {
+   "article": "HB-012",
+   "name": "Military Badge",
+   "slug": "military-badge",
+   "section": "uniforms-regalia",
+   "category": "hand-bullion-badges",
+   "cat_id": "badges",
+   "image": "images/194943f774.jpg",
+   "detail": "Crown, Laurel & St George Cross"
+  },
+  {
+   "article": "MB-001",
+   "name": "Machine Embroidery Badge — US Army Air Forces, Wings & Star",
+   "slug": "machine-embroidery-badge-us-army-air-forces-wings-and-star",
+   "section": "uniforms-regalia",
+   "category": "machine-embroidery-badges",
+   "cat_id": "machine-embroidery",
+   "image": "images/d7b702dc9c.jpg",
+   "detail": "US Army Air Forces, Wings & Star"
+  },
+  {
+   "article": "MB-002",
+   "name": "Machine Embroidery Badge — Canada CF-104, Maple Leaf & Jet",
+   "slug": "machine-embroidery-badge-canada-cf-104-maple-leaf-and-jet",
+   "section": "uniforms-regalia",
+   "category": "machine-embroidery-badges",
+   "cat_id": "machine-embroidery",
+   "image": "images/4072f2d979.jpg",
+   "detail": "Canada CF-104, Maple Leaf & Jet"
+  },
+  {
+   "article": "MB-003",
+   "name": "Machine Embroidery Badge — Winnipeg Police Service",
+   "slug": "machine-embroidery-badge-winnipeg-police-service",
+   "section": "uniforms-regalia",
+   "category": "machine-embroidery-badges",
+   "cat_id": "machine-embroidery",
+   "image": "images/9d1fb1b5e2.jpg",
+   "detail": "Winnipeg Police Service"
+  },
+  {
+   "article": "MB-004",
+   "name": "Machine Embroidery Badge — Martial Arts Eagle & Fist",
+   "slug": "machine-embroidery-badge-martial-arts-eagle-and-fist",
+   "section": "uniforms-regalia",
+   "category": "machine-embroidery-badges",
+   "cat_id": "machine-embroidery",
+   "image": "images/8d7cea3bac.jpg",
+   "detail": "Martial Arts Eagle & Fist"
+  },
+  {
+   "article": "MB-005",
+   "name": "Machine Embroidery Badge — ASU London Security, Corps Commissionnaires",
+   "slug": "machine-embroidery-badge-asu-london-security-corps-commissionnaires",
+   "section": "uniforms-regalia",
+   "category": "machine-embroidery-badges",
+   "cat_id": "machine-embroidery",
+   "image": "images/bd6a0063bb.jpg",
+   "detail": "ASU London Security, Corps Commissionnaires"
+  },
+  {
+   "article": "MB-006",
+   "name": "Machine Embroidery Badge — Kiwanis International",
+   "slug": "machine-embroidery-badge-kiwanis-international",
+   "section": "uniforms-regalia",
+   "category": "machine-embroidery-badges",
+   "cat_id": "machine-embroidery",
+   "image": "images/eb2d5fcecf.jpg",
+   "detail": "Kiwanis International"
+  },
+  {
+   "article": "MB-007",
+   "name": "Machine Embroidery Badge — American Academy of Karate",
+   "slug": "machine-embroidery-badge-american-academy-of-karate",
+   "section": "uniforms-regalia",
+   "category": "machine-embroidery-badges",
+   "cat_id": "machine-embroidery",
+   "image": "images/719f37a1cb.jpg",
+   "detail": "American Academy of Karate"
+  },
+  {
+   "article": "EF-001",
+   "name": "China Flag Patch",
+   "slug": "china-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/2c442a0a30.jpg",
+   "detail": "Shield Cut, Red Border"
+  },
+  {
+   "article": "EF-002",
+   "name": "Denmark Flag Patch",
+   "slug": "denmark-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/beb8dd4e79.jpg",
+   "detail": "Rectangular, Gold Border"
+  },
+  {
+   "article": "EF-003",
+   "name": "Bahrain Flag Patch",
+   "slug": "bahrain-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/5091289ac2.jpg",
+   "detail": "Shield Cut, Gold Border"
+  },
+  {
+   "article": "EF-004",
+   "name": "Italy Flag Patch",
+   "slug": "italy-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/c21e9ff4be.jpg",
+   "detail": "Rectangular, White Border"
+  },
+  {
+   "article": "EF-005",
+   "name": "Algeria Flag Patch",
+   "slug": "algeria-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/5337c78d27.jpg",
+   "detail": "Shield Cut, Black Border"
+  },
+  {
+   "article": "EF-006",
+   "name": "Libya Flag Patch",
+   "slug": "libya-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/6fb25731a8.jpg",
+   "detail": "Shield Cut, Black Border"
+  },
+  {
+   "article": "EF-007",
+   "name": "Liberia Flag Patch",
+   "slug": "liberia-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/26900fffcb.jpg",
+   "detail": "Rectangular, Gold Border"
+  },
+  {
+   "article": "EF-008",
+   "name": "France Flag Patch",
+   "slug": "france-flag-patch",
+   "section": "uniforms-regalia",
+   "category": "embroidered-flags",
+   "cat_id": "flags",
+   "image": "images/4a9e853f20.jpg",
+   "detail": "Rectangular, Tri-Colour Border"
+  },
+  {
+   "article": "EW-001",
+   "name": "Navigator Wings",
+   "slug": "navigator-wings",
+   "section": "uniforms-regalia",
+   "category": "embroidered-wings",
+   "cat_id": "wings",
+   "image": "images/60c5e08d4b.jpg",
+   "detail": "Silver & Gold Compass Star, Navy Felt"
+  },
+  {
+   "article": "EW-002",
+   "name": "Flight Surgeon Wings",
+   "slug": "flight-surgeon-wings",
+   "section": "uniforms-regalia",
+   "category": "embroidered-wings",
+   "cat_id": "wings",
+   "image": "images/b0ac133305.jpg",
+   "detail": "Gold Bullion Eagle & Caduceus, Navy Felt"
+  },
+  {
+   "article": "EW-003",
+   "name": "Master Parachutist Wings",
+   "slug": "master-parachutist-wings",
+   "section": "uniforms-regalia",
+   "category": "embroidered-wings",
+   "cat_id": "wings",
+   "image": "images/f0192f9b51.jpg",
+   "detail": "Gold & Silver Bullion, Black Felt"
+  },
+  {
+   "article": "EW-004",
+   "name": "Parachutist Qualification Wings",
+   "slug": "parachutist-qualification-wings",
+   "section": "uniforms-regalia",
+   "category": "embroidered-wings",
+   "cat_id": "wings",
+   "image": "images/4e94b67e46.jpg",
+   "detail": "Silver Wings, Gold Laurel Wreath"
+  },
+  {
+   "article": "EW-005",
+   "name": "Royal Pilot Wings",
+   "slug": "royal-pilot-wings",
+   "section": "uniforms-regalia",
+   "category": "embroidered-wings",
+   "cat_id": "wings",
+   "image": "images/6417b02a62.jpg",
+   "detail": "Gold Bullion Crown & Lion Crest, Jewelled"
+  },
+  {
+   "article": "EW-006",
+   "name": "RSAF Pilot Wings",
+   "slug": "rsaf-pilot-wings",
+   "section": "uniforms-regalia",
+   "category": "embroidered-wings",
+   "cat_id": "wings",
+   "image": "images/394e9b5970.jpg",
+   "detail": "Gold Bullion, Lion Crest & Laurel Wreath"
+  },
+  {
+   "article": "EP-001",
+   "name": "Rank Bar Epaulette Set",
+   "slug": "rank-bar-epaulette-set",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/9dc6d467f4.jpg",
+   "detail": "Assorted Gold & Silver Stripes, Navy Twill"
+  },
+  {
+   "article": "EP-002",
+   "name": "Cockade Epaulette",
+   "slug": "cockade-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/48c99dfc83.jpg",
+   "detail": "Gold Bullion Rosette, Two Bars, Navy Wool"
+  },
+  {
+   "article": "EP-003",
+   "name": "Ring Device Epaulette",
+   "slug": "ring-device-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/69f347f979.jpg",
+   "detail": "AUSTRALIA, Gold Bullion, Three Bars"
+  },
+  {
+   "article": "EP-004",
+   "name": "Four-Bar Gold Epaulette",
+   "slug": "four-bar-gold-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/8bdc56b168.jpg",
+   "detail": "Rope Braid, Navy Felt"
+  },
+  {
+   "article": "EP-005",
+   "name": "Four-Bar Silver Epaulette",
+   "slug": "four-bar-silver-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/0b8e777123.jpg",
+   "detail": "Rope Braid, Black Felt"
+  },
+  {
+   "article": "EP-006",
+   "name": "Shield Device Epaulette",
+   "slug": "shield-device-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/5aebc20965.jpg",
+   "detail": "Gold Bullion, Triple Wave Bars"
+  },
+  {
+   "article": "EP-007",
+   "name": "Diamond Lattice Epaulette",
+   "slug": "diamond-lattice-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/3f5e8223cb.jpg",
+   "detail": "Gold Bullion, Two Bars"
+  },
+  {
+   "article": "EP-008",
+   "name": "Loop Device Epaulette",
+   "slug": "loop-device-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/79dd4ae2d5.jpg",
+   "detail": "Gold Bullion Teardrop, Two Bars"
+  },
+  {
+   "article": "EP-009",
+   "name": "Anchor Epaulette",
+   "slug": "anchor-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/0c8e4da036.jpg",
+   "detail": "Gold Bullion Anchor, Two Bars, Black Wool"
+  },
+  {
+   "article": "EP-010",
+   "name": "Star Epaulette",
+   "slug": "star-epaulette",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/ef05202a4b.jpg",
+   "detail": "Gold Bullion Star & Button, Four Bars"
+  },
+  {
+   "article": "EP-011",
+   "name": "Fringed Epaulette — Red Wool, Gold Bullion Button",
+   "slug": "fringed-epaulette-red-wool-gold-bullion-button",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/22faacca8a.jpg",
+   "detail": "Red Wool, Gold Bullion Button"
+  },
+  {
+   "article": "EP-012",
+   "name": "Fringed Epaulette — Black Felt, Gold Bullion Braid & Fringe",
+   "slug": "fringed-epaulette-black-felt-gold-bullion-braid-and-fringe",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/8e5857f298.jpg",
+   "detail": "Black Felt, Gold Bullion Braid & Fringe"
+  },
+  {
+   "article": "EP-013",
+   "name": "Fringed Epaulette Pair",
+   "slug": "fringed-epaulette-pair",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/b8e91c0cbb.jpg",
+   "detail": "Gold & Silver Striped Cloth, Bullion Fringe"
+  },
+  {
+   "article": "EP-014",
+   "name": "Fringed Epaulette — Black Leather, Gold Bullion Cord & Heavy Fringe",
+   "slug": "fringed-epaulette-black-leather-gold-bullion-cord-and-heavy-fringe",
+   "section": "uniforms-regalia",
+   "category": "epaulettes",
+   "cat_id": "epaulettes",
+   "image": "images/0f58881363.jpg",
+   "detail": "Black Leather, Gold Bullion Cord & Heavy Fringe"
+  },
+  {
+   "article": "SB-001",
+   "name": "Corded Shoulder Board — Maroon Velvet / Gold Bullion Braid",
+   "slug": "corded-shoulder-board-maroon-velvet-gold-bullion-braid",
+   "section": "uniforms-regalia",
+   "category": "corded-shoulder-boards",
+   "cat_id": "shoulder-boards",
+   "image": "images/8bf839bf50.jpg",
+   "detail": "Maroon Velvet / Gold Bullion Braid"
+  },
+  {
+   "article": "SB-002",
+   "name": "Corded Shoulder Board — Maroon Felt / Gold Cord Edge",
+   "slug": "corded-shoulder-board-maroon-felt-gold-cord-edge",
+   "section": "uniforms-regalia",
+   "category": "corded-shoulder-boards",
+   "cat_id": "shoulder-boards",
+   "image": "images/56ec2fd704.jpg",
+   "detail": "Maroon Felt / Gold Cord Edge"
+  },
+  {
+   "article": "SB-003",
+   "name": "Corded Shoulder Board — Maroon Wool / Gold Bullion Weave, Leather Strap",
+   "slug": "corded-shoulder-board-maroon-wool-gold-bullion-weave-leather-strap",
+   "section": "uniforms-regalia",
+   "category": "corded-shoulder-boards",
+   "cat_id": "shoulder-boards",
+   "image": "images/f9261b4735.jpg",
+   "detail": "Maroon Wool / Gold Bullion Weave, Leather Strap"
+  },
+  {
+   "article": "CV-001",
+   "name": "Chevron — 1-Bar, Black Felt / Silver Stripe",
+   "slug": "chevron-1-bar-black-felt-silver-stripe",
+   "section": "uniforms-regalia",
+   "category": "chevrons",
+   "cat_id": "chevrons",
+   "image": "images/74d2fc4bed.jpg",
+   "detail": "1-Bar, Black Felt / Silver Stripe"
+  },
+  {
+   "article": "CV-002",
+   "name": "Chevron — 3-Bar, Sky Blue / Gold Bullion",
+   "slug": "chevron-3-bar-sky-blue-gold-bullion",
+   "section": "uniforms-regalia",
+   "category": "chevrons",
+   "cat_id": "chevrons",
+   "image": "images/8205dac4f4.jpg",
+   "detail": "3-Bar, Sky Blue / Gold Bullion"
+  },
+  {
+   "article": "CV-003",
+   "name": "Chevron — 3-Bar, Black / Gold Bullion",
+   "slug": "chevron-3-bar-black-gold-bullion",
+   "section": "uniforms-regalia",
+   "category": "chevrons",
+   "cat_id": "chevrons",
+   "image": "images/9ddb5b70f2.jpg",
+   "detail": "3-Bar, Black / Gold Bullion"
+  },
+  {
+   "article": "CV-004",
+   "name": "Chevron — 1-Bar, Navy / Gold Cord",
+   "slug": "chevron-1-bar-navy-gold-cord",
+   "section": "uniforms-regalia",
+   "category": "chevrons",
+   "cat_id": "chevrons",
+   "image": "images/6cacc522d8.jpg",
+   "detail": "1-Bar, Navy / Gold Cord"
+  },
+  {
+   "article": "CV-005",
+   "name": "Chevron — 2-Bar, Olive Green / Silver",
+   "slug": "chevron-2-bar-olive-green-silver",
+   "section": "uniforms-regalia",
+   "category": "chevrons",
+   "cat_id": "chevrons",
+   "image": "images/f6fa22aef0.jpg",
+   "detail": "2-Bar, Olive Green / Silver"
+  },
+  {
+   "article": "CV-006",
+   "name": "Chevron — 3-Bar, Navy / Sage Green",
+   "slug": "chevron-3-bar-navy-sage-green",
+   "section": "uniforms-regalia",
+   "category": "chevrons",
+   "cat_id": "chevrons",
+   "image": "images/d6efe06b81.jpg",
+   "detail": "3-Bar, Navy / Sage Green"
+  },
+  {
+   "article": "AG-001",
+   "name": "Single Cord Aiguillette",
+   "slug": "single-cord-aiguillette",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/661bd538c5.jpg",
+   "detail": "Black, Braided Loop & Tassel"
+  },
+  {
+   "article": "AG-002",
+   "name": "Double Cord Aiguillette",
+   "slug": "double-cord-aiguillette",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/0bfb172cb1.jpg",
+   "detail": "Gold Bullion, Twin Tassels"
+  },
+  {
+   "article": "AG-003",
+   "name": "Herringbone Aiguillette — Red & Gold, Twin Loop",
+   "slug": "herringbone-aiguillette-red-and-gold-twin-loop",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/751a3adf35.jpg",
+   "detail": "Red & Gold, Twin Loop"
+  },
+  {
+   "article": "AG-004",
+   "name": "Herringbone Aiguillette — Navy & Silver, Twin Loop",
+   "slug": "herringbone-aiguillette-navy-and-silver-twin-loop",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/0569146c25.jpg",
+   "detail": "Navy & Silver, Twin Loop"
+  },
+  {
+   "article": "AG-005",
+   "name": "Officer's Aiguillette — Navy & Gold, Metal Tips & Hook",
+   "slug": "officer-s-aiguillette-navy-and-gold-metal-tips-and-hook",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/77a0695f8a.jpg",
+   "detail": "Navy & Gold, Metal Tips & Hook"
+  },
+  {
+   "article": "AG-006",
+   "name": "Officer's Aiguillette — Gold & Red, Metal Tips & Hook",
+   "slug": "officer-s-aiguillette-gold-and-red-metal-tips-and-hook",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/e1bf7b3df2.jpg",
+   "detail": "Gold & Red, Metal Tips & Hook"
+  },
+  {
+   "article": "AG-007",
+   "name": "Officer's Aiguillette — White & Gold, Metal Tips & Hook",
+   "slug": "officer-s-aiguillette-white-and-gold-metal-tips-and-hook",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/725cb159f6.jpg",
+   "detail": "White & Gold, Metal Tips & Hook"
+  },
+  {
+   "article": "AG-008",
+   "name": "Officer's Aiguillette — Navy & Silver, Metal Tips",
+   "slug": "officer-s-aiguillette-navy-and-silver-metal-tips",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/a73849a7fe.jpg",
+   "detail": "Navy & Silver, Metal Tips"
+  },
+  {
+   "article": "AG-009",
+   "name": "Officer's Aiguillette — All Gold, Metal Tips & Hooks",
+   "slug": "officer-s-aiguillette-all-gold-metal-tips-and-hooks",
+   "section": "uniforms-regalia",
+   "category": "aiguillettes",
+   "cat_id": "aiguillettes",
+   "image": "images/9799c64ff6.jpg",
+   "detail": "All Gold, Metal Tips & Hooks"
+  },
+  {
+   "article": "LN-001",
+   "name": "Double Cord Lanyard",
+   "slug": "double-cord-lanyard",
+   "section": "uniforms-regalia",
+   "category": "lanyards",
+   "cat_id": "lanyards",
+   "image": "images/8e7d1763a0.jpg",
+   "detail": "Silver & Black, Gold Twin Tassels"
+  },
+  {
+   "article": "LN-002",
+   "name": "Woven Lanyard",
+   "slug": "woven-lanyard",
+   "section": "uniforms-regalia",
+   "category": "lanyards",
+   "cat_id": "lanyards",
+   "image": "images/7566695e14.jpg",
+   "detail": "Navy & Gold, Metal Hook"
+  },
+  {
+   "article": "LN-003",
+   "name": "Braided Lanyard",
+   "slug": "braided-lanyard",
+   "section": "uniforms-regalia",
+   "category": "lanyards",
+   "cat_id": "lanyards",
+   "image": "images/06c997be70.jpg",
+   "detail": "All Gold, Loop End"
+  },
+  {
+   "article": "LN-004",
+   "name": "Twisted Cord Lanyard Set",
+   "slug": "twisted-cord-lanyard-set",
+   "section": "uniforms-regalia",
+   "category": "lanyards",
+   "cat_id": "lanyards",
+   "image": "images/0d868475e6.jpg",
+   "detail": "Gold & Black / Black & White"
+  },
+  {
+   "article": "LN-005",
+   "name": "Multi-Loop Lanyard",
+   "slug": "multi-loop-lanyard",
+   "section": "uniforms-regalia",
+   "category": "lanyards",
+   "cat_id": "lanyards",
+   "image": "images/eb501aebd1.jpg",
+   "detail": "Gold Bullion, Knotwork & Hook"
+  },
+  {
+   "article": "LN-006",
+   "name": "Single Cord Lanyard",
+   "slug": "single-cord-lanyard",
+   "section": "uniforms-regalia",
+   "category": "lanyards",
+   "cat_id": "lanyards",
+   "image": "images/a9120ebf64.jpg",
+   "detail": "Royal Blue, Braided Tassel"
+  },
+  {
+   "article": "TS-001",
+   "name": "Sword Knot Tassel",
+   "slug": "sword-knot-tassel",
+   "section": "uniforms-regalia",
+   "category": "tassels",
+   "cat_id": "tassels",
+   "image": "images/7dc1b3a0b3.jpg",
+   "detail": "Ivory & Crimson, Gold Cord"
+  },
+  {
+   "article": "TS-002",
+   "name": "Key Tassel — Cream & Red Silk, Gold Button",
+   "slug": "key-tassel-cream-and-red-silk-gold-button",
+   "section": "uniforms-regalia",
+   "category": "tassels",
+   "cat_id": "tassels",
+   "image": "images/648e640b60.jpg",
+   "detail": "Cream & Red Silk, Gold Button"
+  },
+  {
+   "article": "TS-003",
+   "name": "Key Tassel — Full Gold Bullion Silk",
+   "slug": "key-tassel-full-gold-bullion-silk",
+   "section": "uniforms-regalia",
+   "category": "tassels",
+   "cat_id": "tassels",
+   "image": "images/31ac5a3c36.jpg",
+   "detail": "Full Gold Bullion Silk"
+  },
+  {
+   "article": "TS-004",
+   "name": "Key Tassel — Full Red Silk",
+   "slug": "key-tassel-full-red-silk",
+   "section": "uniforms-regalia",
+   "category": "tassels",
+   "cat_id": "tassels",
+   "image": "images/db7981297a.jpg",
+   "detail": "Full Red Silk"
+  },
+  {
+   "article": "TS-005",
+   "name": "Bullion Tassel",
+   "slug": "bullion-tassel",
+   "section": "uniforms-regalia",
+   "category": "tassels",
+   "cat_id": "tassels",
+   "image": "images/75d4ba391e.jpg",
+   "detail": "Antique Gold Wire, Twisted Cords"
+  },
+  {
+   "article": "TS-006",
+   "name": "Lanyard Tassel",
+   "slug": "lanyard-tassel",
+   "section": "uniforms-regalia",
+   "category": "tassels",
+   "cat_id": "tassels",
+   "image": "images/5ed740682e.jpg",
+   "detail": "Navy & Gold Two-Tone Cord"
+  },
+  {
+   "article": "SK-001",
+   "name": "Officer's Sword Knot",
+   "slug": "officer-s-sword-knot",
+   "section": "uniforms-regalia",
+   "category": "sword-knots",
+   "cat_id": "sword-knots",
+   "image": "images/35e6ad8ed1.jpg",
+   "detail": "Gold & Black, Woven Barrel, Long Strap"
+  },
+  {
+   "article": "SK-002",
+   "name": "Sword Knot — Gold Bullion, Woven Acorn, Braided Loop",
+   "slug": "sword-knot-gold-bullion-woven-acorn-braided-loop",
+   "section": "uniforms-regalia",
+   "category": "sword-knots",
+   "cat_id": "sword-knots",
+   "image": "images/59ad095cca.jpg",
+   "detail": "Gold Bullion, Woven Acorn, Braided Loop"
+  },
+  {
+   "article": "SK-003",
+   "name": "Sword Knot — Gold Bullion Tassel, Regimental Striped Strap",
+   "slug": "sword-knot-gold-bullion-tassel-regimental-striped-strap",
+   "section": "uniforms-regalia",
+   "category": "sword-knots",
+   "cat_id": "sword-knots",
+   "image": "images/7fd710d325.jpg",
+   "detail": "Gold Bullion Tassel, Regimental Striped Strap"
+  },
+  {
+   "article": "SK-004",
+   "name": "Sword Knot — Silver & Black, Woven Acorn, Cord Loop",
+   "slug": "sword-knot-silver-and-black-woven-acorn-cord-loop",
+   "section": "uniforms-regalia",
+   "category": "sword-knots",
+   "cat_id": "sword-knots",
+   "image": "images/ca55fe07b0.jpg",
+   "detail": "Silver & Black, Woven Acorn, Cord Loop"
+  },
+  {
+   "article": "SK-005",
+   "name": "Sword Knot — White Cord Ball, Maroon Ribbon Strap",
+   "slug": "sword-knot-white-cord-ball-maroon-ribbon-strap",
+   "section": "uniforms-regalia",
+   "category": "sword-knots",
+   "cat_id": "sword-knots",
+   "image": "images/fa2fd587af.jpg",
+   "detail": "White Cord Ball, Maroon Ribbon Strap"
+  },
+  {
+   "article": "CP-001",
+   "name": "Cavalry Campaign Hat",
+   "slug": "cavalry-campaign-hat",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/473465d558.jpg",
+   "detail": "Black Felt, Gold Cord Band"
+  },
+  {
+   "article": "CP-002",
+   "name": "ACU Patrol Cap",
+   "slug": "acu-patrol-cap",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/4a995b8e77.jpg",
+   "detail": "Digital Camouflage"
+  },
+  {
+   "article": "CP-003",
+   "name": "Shako Ceremonial Cap",
+   "slug": "shako-ceremonial-cap",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/41966a7276.jpg",
+   "detail": "Maroon Velvet, Gold Braid & Leather Peak"
+  },
+  {
+   "article": "CP-004",
+   "name": "Field Cap",
+   "slug": "field-cap",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/8f6f452752.jpg",
+   "detail": "Woodland Camouflage Wool, Ear Flaps"
+  },
+  {
+   "article": "CP-005",
+   "name": "Police Ball Cap",
+   "slug": "police-ball-cap",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/c2b55af9b0.jpg",
+   "detail": "Navy Twill, Embroidered POLICE"
+  },
+  {
+   "article": "CP-006",
+   "name": "Officer's Peaked Cap — Khaki, Red Velvet Band, Bullion Badge",
+   "slug": "officer-s-peaked-cap-khaki-red-velvet-band-bullion-badge",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/c662eaed72.jpg",
+   "detail": "Khaki, Red Velvet Band, Bullion Badge"
+  },
+  {
+   "article": "CP-007",
+   "name": "Officer's Peaked Cap — Navy, Gold Bullion Oak Leaf Braid",
+   "slug": "officer-s-peaked-cap-navy-gold-bullion-oak-leaf-braid",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/4de4b97cee.jpg",
+   "detail": "Navy, Gold Bullion Oak Leaf Braid"
+  },
+  {
+   "article": "CP-008",
+   "name": "Police Peaked Cap",
+   "slug": "police-peaked-cap",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/643036dc4e.jpg",
+   "detail": "Navy, Patent Peak, Silver Badge"
+  },
+  {
+   "article": "CP-009",
+   "name": "Naval Beret",
+   "slug": "naval-beret",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/9991cdec4b.jpg",
+   "detail": "Navy Wool, Red Pom-Pom, Anchor Badge"
+  },
+  {
+   "article": "CP-010",
+   "name": "Officer's Peaked Cap — Green Wool, Silver Piping & Wreath Badge",
+   "slug": "officer-s-peaked-cap-green-wool-silver-piping-and-wreath-badge",
+   "section": "uniforms-regalia",
+   "category": "caps-and-hats",
+   "cat_id": "caps-hats",
+   "image": "images/7d6672a841.jpg",
+   "detail": "Green Wool, Silver Piping & Wreath Badge"
+  },
+  {
+   "article": "CC-001",
+   "name": "Cap Chain Strap Set",
+   "slug": "cap-chain-strap-set",
+   "section": "uniforms-regalia",
+   "category": "cap-chains",
+   "cat_id": "cap-chains",
+   "image": "images/55dc33a796.jpg",
+   "detail": "Gold Bullion, Seven Weave Styles"
+  },
+  {
+   "article": "CC-002",
+   "name": "Cap Chain Set",
+   "slug": "cap-chain-set",
+   "section": "uniforms-regalia",
+   "category": "cap-chains",
+   "cat_id": "cap-chains",
+   "image": "images/02652d609d.jpg",
+   "detail": "Braided Cord, Six Regimental Colours"
+  },
+  {
+   "article": "CC-003",
+   "name": "Cap Chain",
+   "slug": "cap-chain",
+   "section": "uniforms-regalia",
+   "category": "cap-chains",
+   "cat_id": "cap-chains",
+   "image": "images/f2218baac4.jpg",
+   "detail": "Twisted Cord, Navy / Red-Silver / Gold"
+  },
+  {
+   "article": "MD-001",
+   "name": "Breast Star Badge — Silver Rays, Enamel Shamrock Centre",
+   "slug": "breast-star-badge-silver-rays-enamel-shamrock-centre",
+   "section": "uniforms-regalia",
+   "category": "miniature-medals",
+   "cat_id": "miniature-medals",
+   "image": "images/f1601e4cfa.jpg",
+   "detail": "Silver Rays, Enamel Shamrock Centre"
+  },
+  {
+   "article": "MD-002",
+   "name": "Order Medal — Purple Ribbon, Red & Gold IHSV Cross",
+   "slug": "order-medal-purple-ribbon-red-and-gold-ihsv-cross",
+   "section": "uniforms-regalia",
+   "category": "miniature-medals",
+   "cat_id": "miniature-medals",
+   "image": "images/f8db657cb6.jpg",
+   "detail": "Purple Ribbon, Red & Gold IHSV Cross"
+  },
+  {
+   "article": "MD-003",
+   "name": "Order Medal — Purple Ribbon, Gold Crown & Enamel Cross",
+   "slug": "order-medal-purple-ribbon-gold-crown-and-enamel-cross",
+   "section": "uniforms-regalia",
+   "category": "miniature-medals",
+   "cat_id": "miniature-medals",
+   "image": "images/e45563b8df.jpg",
+   "detail": "Purple Ribbon, Gold Crown & Enamel Cross"
+  },
+  {
+   "article": "MD-004",
+   "name": "Order Medal — Black Ribbon, Red Enamel Maltese Cross",
+   "slug": "order-medal-black-ribbon-red-enamel-maltese-cross",
+   "section": "uniforms-regalia",
+   "category": "miniature-medals",
+   "cat_id": "miniature-medals",
+   "image": "images/2cf87a6aaf.jpg",
+   "detail": "Black Ribbon, Red Enamel Maltese Cross"
+  },
+  {
+   "article": "MD-005",
+   "name": "Order Medal — White Ribbon, Silver Dove & Jerusalem Cross",
+   "slug": "order-medal-white-ribbon-silver-dove-and-jerusalem-cross",
+   "section": "uniforms-regalia",
+   "category": "miniature-medals",
+   "cat_id": "miniature-medals",
+   "image": "images/064d6b1e07.jpg",
+   "detail": "White Ribbon, Silver Dove & Jerusalem Cross"
+  },
+  {
+   "article": "MD-006",
+   "name": "Breast Star Badge — Silver Rays, White Enamel Maltese Cross",
+   "slug": "breast-star-badge-silver-rays-white-enamel-maltese-cross",
+   "section": "uniforms-regalia",
+   "category": "miniature-medals",
+   "cat_id": "miniature-medals",
+   "image": "images/a730fa09cf.jpg",
+   "detail": "Silver Rays, White Enamel Maltese Cross"
+  },
+  {
+   "article": "MD-007",
+   "name": "Order Medal — Black Ribbon, Gold Crown & Red Maltese Cross",
+   "slug": "order-medal-black-ribbon-gold-crown-and-red-maltese-cross",
+   "section": "uniforms-regalia",
+   "category": "miniature-medals",
+   "cat_id": "miniature-medals",
+   "image": "images/cb8669268e.jpg",
+   "detail": "Black Ribbon, Gold Crown & Red Maltese Cross"
+  },
+  {
+   "article": "AB-001",
+   "name": "Arm Band — Kanji Characters, Cream Canvas with Grommets",
+   "slug": "arm-band-kanji-characters-cream-canvas-with-grommets",
+   "section": "uniforms-regalia",
+   "category": "arm-bands",
+   "cat_id": "armbands",
+   "image": "images/ac30a767bf.jpg",
+   "detail": "Kanji Characters, Cream Canvas with Grommets"
+  },
+  {
+   "article": "AB-002",
+   "name": "Arm Band — MP Military Police, Red with Black Embroidery",
+   "slug": "arm-band-mp-military-police-red-with-black-embroidery",
+   "section": "uniforms-regalia",
+   "category": "arm-bands",
+   "cat_id": "armbands",
+   "image": "images/ccbb384d06.jpg",
+   "detail": "MP Military Police, Red with Black Embroidery"
+  },
+  {
+   "article": "AB-003",
+   "name": "Arm Band — Ceremonial, Red & White with Gold Star Badge",
+   "slug": "arm-band-ceremonial-red-and-white-with-gold-star-badge",
+   "section": "uniforms-regalia",
+   "category": "arm-bands",
+   "cat_id": "armbands",
+   "image": "images/dc5e2f4834.jpg",
+   "detail": "Ceremonial, Red & White with Gold Star Badge"
+  },
+  {
+   "article": "AB-004",
+   "name": "Arm Band — Rank Chevron, Black Felt with Gold Stripes",
+   "slug": "arm-band-rank-chevron-black-felt-with-gold-stripes",
+   "section": "uniforms-regalia",
+   "category": "arm-bands",
+   "cat_id": "armbands",
+   "image": "images/ba3b62d10f.jpg",
+   "detail": "Rank Chevron, Black Felt with Gold Stripes"
+  },
+  {
+   "article": "AB-005",
+   "name": "Arm Band — Medical Red Cross, Khaki Canvas",
+   "slug": "arm-band-medical-red-cross-khaki-canvas",
+   "section": "uniforms-regalia",
+   "category": "arm-bands",
+   "cat_id": "armbands",
+   "image": "images/9bf874540c.jpg",
+   "detail": "Medical Red Cross, Khaki Canvas"
+  },
+  {
+   "article": "AB-006",
+   "name": "Arm Band — MP Military Police, Black with Red Embroidery",
+   "slug": "arm-band-mp-military-police-black-with-red-embroidery",
+   "section": "uniforms-regalia",
+   "category": "arm-bands",
+   "cat_id": "armbands",
+   "image": "images/6b0d056e1e.jpg",
+   "detail": "MP Military Police, Black with Red Embroidery"
+  },
+  {
+   "article": "PN-001",
+   "name": "Pennant — Fire Station Bukit Batok",
+   "slug": "pennant-fire-station-bukit-batok",
+   "section": "uniforms-regalia",
+   "category": "pennants",
+   "cat_id": "pennants",
+   "image": "images/5a2743592d.jpg",
+   "detail": "Fire Station Bukit Batok"
+  },
+  {
+   "article": "PN-002",
+   "name": "Pennant — Royal Australian Navy — HMAS Harman",
+   "slug": "pennant-royal-australian-navy-hmas-harman",
+   "section": "uniforms-regalia",
+   "category": "pennants",
+   "cat_id": "pennants",
+   "image": "images/8a5550e71e.jpg",
+   "detail": "Royal Australian Navy — HMAS Harman"
+  },
+  {
+   "article": "PN-003",
+   "name": "Pennant — Fire Station Yishun",
+   "slug": "pennant-fire-station-yishun",
+   "section": "uniforms-regalia",
+   "category": "pennants",
+   "cat_id": "pennants",
+   "image": "images/487afb1be9.jpg",
+   "detail": "Fire Station Yishun"
+  },
+  {
+   "article": "PN-004",
+   "name": "Pennant — Honor a Gral. Alberto Enriquez Gallo",
+   "slug": "pennant-honor-a-gral-alberto-enriquez-gallo",
+   "section": "uniforms-regalia",
+   "category": "pennants",
+   "cat_id": "pennants",
+   "image": "images/d1eb6c8ffc.jpg",
+   "detail": "Honor a Gral. Alberto Enriquez Gallo"
+  },
+  {
+   "article": "HS-001",
+   "name": "Holy Sepulchre Badge — Round, Gold Circle Border",
+   "slug": "holy-sepulchre-badge-round-gold-circle-border",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/3490b9b972.jpg",
+   "detail": "Round, Gold Circle Border"
+  },
+  {
+   "article": "HS-002",
+   "name": "Holy Sepulchre Badge — Round, Gold Laurel Wreath",
+   "slug": "holy-sepulchre-badge-round-gold-laurel-wreath",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/946d4e562a.jpg",
+   "detail": "Round, Gold Laurel Wreath"
+  },
+  {
+   "article": "HS-003",
+   "name": "Holy Sepulchre Pouch",
+   "slug": "holy-sepulchre-pouch",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/055c9df192.jpg",
+   "detail": "Black, Red Jerusalem Cross"
+  },
+  {
+   "article": "HS-004",
+   "name": "Holy Sepulchre Lapel Pin",
+   "slug": "holy-sepulchre-lapel-pin",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/cae2c07700.jpg",
+   "detail": "Gold, Red Enamel Cross"
+  },
+  {
+   "article": "HS-005",
+   "name": "Holy Sepulchre Gloves",
+   "slug": "holy-sepulchre-gloves",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/003b25d396.jpg",
+   "detail": "White, Jerusalem Cross"
+  },
+  {
+   "article": "HS-006",
+   "name": "Holy Sepulchre Medal",
+   "slug": "holy-sepulchre-medal",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/551ab78011.jpg",
+   "detail": "Eagle & Jerusalem Cross"
+  },
+  {
+   "article": "HS-007",
+   "name": "Holy Sepulchre Cape",
+   "slug": "holy-sepulchre-cape",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/b1a1725948.jpg",
+   "detail": "White, Hooded, Red Cross"
+  },
+  {
+   "article": "HS-008",
+   "name": "Holy Sepulchre T-Shirt",
+   "slug": "holy-sepulchre-t-shirt",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/132045945e.jpg",
+   "detail": "White, Embroidered Cross"
+  },
+  {
+   "article": "HS-009",
+   "name": "Holy Sepulchre Rosette",
+   "slug": "holy-sepulchre-rosette",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/87505238a6.jpg",
+   "detail": "Navy, Gold & Red Cross"
+  },
+  {
+   "article": "HS-010",
+   "name": "Hand Embroidery Beret Badges",
+   "slug": "hand-embroidery-beret-badges",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/97001e4cc6.jpg",
+   "detail": "Jerusalem Cross, Assorted Set"
+  },
+  {
+   "article": "HS-011",
+   "name": "Beret of Holy Sepulchre",
+   "slug": "beret-of-holy-sepulchre",
+   "section": "uniforms-regalia",
+   "category": "holy-sepulchre-products",
+   "cat_id": "holy-sepulchre",
+   "image": "images/7acbab2bdb.jpg",
+   "detail": "Black Velvet, Jerusalem Cross"
+  },
+  {
+   "article": "MS-001",
+   "name": "PGP Grand Officer's Collar",
+   "slug": "pgp-grand-officer-s-collar",
+   "section": "uniforms-regalia",
+   "category": "masonic-aprons-and-collars",
+   "cat_id": "aprons",
+   "image": "images/bc20435be9.jpg",
+   "detail": "Purple Velvet, Gold Lettering"
+  },
+  {
+   "article": "MS-002",
+   "name": "Wheat & Laurel Grand Collar",
+   "slug": "wheat-and-laurel-grand-collar",
+   "section": "uniforms-regalia",
+   "category": "masonic-aprons-and-collars",
+   "cat_id": "aprons",
+   "image": "images/cf55e4c16e.jpg",
+   "detail": "Purple Velvet, Bullion Wheat & Laurel"
+  },
+  {
+   "article": "MS-003",
+   "name": "Provincial Rose Collar",
+   "slug": "provincial-rose-collar",
+   "section": "uniforms-regalia",
+   "category": "masonic-aprons-and-collars",
+   "cat_id": "aprons",
+   "image": "images/765acb2dbc.jpg",
+   "detail": "Blue & Purple, Laurel & Rose Jewel"
+  },
+  {
+   "article": "RB-001",
+   "name": "Striped Ribbon — Forest Green / Gold Centre Stripe",
+   "slug": "striped-ribbon-forest-green-gold-centre-stripe",
+   "section": "ribbons",
+   "category": "striped-ribbons",
+   "cat_id": "striped-ribbons",
+   "image": "images/ee7d837067.jpg",
+   "detail": "Forest Green / Gold Centre Stripe"
+  },
+  {
+   "article": "RB-002",
+   "name": "Striped Ribbon — Maroon / Black & Gold Double Stripe",
+   "slug": "striped-ribbon-maroon-black-and-gold-double-stripe",
+   "section": "ribbons",
+   "category": "striped-ribbons",
+   "cat_id": "striped-ribbons",
+   "image": "images/3d268d65a5.jpg",
+   "detail": "Maroon / Black & Gold Double Stripe"
+  },
+  {
+   "article": "RB-003",
+   "name": "Striped Ribbon — Red / White / Blue Tricolour",
+   "slug": "striped-ribbon-red-white-blue-tricolour",
+   "section": "ribbons",
+   "category": "striped-ribbons",
+   "cat_id": "striped-ribbons",
+   "image": "images/47b3bfc782.jpg",
+   "detail": "Red / White / Blue Tricolour"
+  },
+  {
+   "article": "RB-004",
+   "name": "Striped Ribbon — Royal Blue / Gold Double Stripe",
+   "slug": "striped-ribbon-royal-blue-gold-double-stripe",
+   "section": "ribbons",
+   "category": "striped-ribbons",
+   "cat_id": "striped-ribbons",
+   "image": "images/2aec08554a.jpg",
+   "detail": "Royal Blue / Gold Double Stripe"
+  },
+  {
+   "article": "RB-005",
+   "name": "Striped Ribbon — Navy / Maroon Centre Stripe",
+   "slug": "striped-ribbon-navy-maroon-centre-stripe",
+   "section": "ribbons",
+   "category": "striped-ribbons",
+   "cat_id": "striped-ribbons",
+   "image": "images/82d1bac1ae.jpg",
+   "detail": "Navy / Maroon Centre Stripe"
+  },
+  {
+   "article": "RB-006",
+   "name": "Moiré Ribbon — Purple",
+   "slug": "moire-ribbon-purple",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/07c59eb325.jpg",
+   "detail": "Purple"
+  },
+  {
+   "article": "RB-007",
+   "name": "Moiré Ribbon — White",
+   "slug": "moire-ribbon-white",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/f68b3dfdff.jpg",
+   "detail": "White"
+  },
+  {
+   "article": "RB-008",
+   "name": "Moiré Ribbon — Teal",
+   "slug": "moire-ribbon-teal",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/5e83ed524e.jpg",
+   "detail": "Teal"
+  },
+  {
+   "article": "RB-009",
+   "name": "Moiré Ribbon — Dusty Pink",
+   "slug": "moire-ribbon-dusty-pink",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/8656b61211.jpg",
+   "detail": "Dusty Pink"
+  },
+  {
+   "article": "RB-010",
+   "name": "Moiré Ribbon — Green",
+   "slug": "moire-ribbon-green",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/0ad92c3bf2.jpg",
+   "detail": "Green"
+  },
+  {
+   "article": "RB-011",
+   "name": "Moiré Ribbon — Burgundy",
+   "slug": "moire-ribbon-burgundy",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/7deb75a986.jpg",
+   "detail": "Burgundy"
+  },
+  {
+   "article": "RB-012",
+   "name": "Moiré Ribbon — Navy",
+   "slug": "moire-ribbon-navy",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/a0de8f25cb.jpg",
+   "detail": "Navy"
+  },
+  {
+   "article": "RB-013",
+   "name": "Moiré Ribbon — Black",
+   "slug": "moire-ribbon-black",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/5d87c4360c.jpg",
+   "detail": "Black"
+  },
+  {
+   "article": "RB-014",
+   "name": "Moiré Ribbon — Copper",
+   "slug": "moire-ribbon-copper",
+   "section": "ribbons",
+   "category": "moire-ribbons",
+   "cat_id": "moire-ribbons",
+   "image": "images/a18836a611.jpg",
+   "detail": "Copper"
+  },
+  {
+   "article": "SH-001",
+   "name": "Sash — Green Moiré",
+   "slug": "sash-green-moire",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/1da72bebb7.jpg",
+   "detail": ""
+  },
+  {
+   "article": "SH-002",
+   "name": "Sash — Pink Moiré",
+   "slug": "sash-pink-moire",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/54d1fddc36.jpg",
+   "detail": ""
+  },
+  {
+   "article": "SH-003",
+   "name": "Sash — Green & Gold",
+   "slug": "sash-green-and-gold",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/8f35fef092.jpg",
+   "detail": ""
+  },
+  {
+   "article": "SH-004",
+   "name": "Sash — Navy & Maroon",
+   "slug": "sash-navy-and-maroon",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/5dbca759b6.jpg",
+   "detail": ""
+  },
+  {
+   "article": "SH-005",
+   "name": "Sash — Blue/White/Red",
+   "slug": "sash-blue-white-red",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/2c7985f2d8.jpg",
+   "detail": ""
+  },
+  {
+   "article": "SH-006",
+   "name": "Striped Ceremonial Sash — Royal Blue & Gold, Bow & Clip",
+   "slug": "striped-ceremonial-sash-royal-blue-and-gold-bow-and-clip",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/bea99c365b.jpg",
+   "detail": "Royal Blue & Gold, Bow & Clip"
+  },
+  {
+   "article": "SH-007",
+   "name": "Striped Ceremonial Sash — Red, Black & Gold, Bow & Clip",
+   "slug": "striped-ceremonial-sash-red-black-and-gold-bow-and-clip",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/1b27525eec.jpg",
+   "detail": "Red, Black & Gold, Bow & Clip"
+  },
+  {
+   "article": "SH-008",
+   "name": "Striped Ceremonial Sash — Navy & White, Bow & Clip",
+   "slug": "striped-ceremonial-sash-navy-and-white-bow-and-clip",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/9e906f6f8f.jpg",
+   "detail": "Navy & White, Bow & Clip"
+  },
+  {
+   "article": "SH-009",
+   "name": "Sash — Black Moiré",
+   "slug": "sash-black-moire",
+   "section": "sashes",
+   "category": "",
+   "cat_id": "moiré",
+   "image": "images/0e61f62574.jpg",
+   "detail": "Bow & Clip"
+  },
+  {
+   "article": "RS-001",
+   "name": "Ribbon-Bar Rosette — Netherlands Service Ribbon",
+   "slug": "ribbon-bar-rosette-netherlands-service-ribbon",
+   "section": "rosettes",
+   "category": "ribbon-bar-rosettes",
+   "cat_id": "ribbon-bar",
+   "image": "images/81187ca6ae.jpg",
+   "detail": "Netherlands Service Ribbon"
+  },
+  {
+   "article": "RS-002",
+   "name": "Ribbon-Bar Rosette — Dutch Civic Ribbon",
+   "slug": "ribbon-bar-rosette-dutch-civic-ribbon",
+   "section": "rosettes",
+   "category": "ribbon-bar-rosettes",
+   "cat_id": "ribbon-bar",
+   "image": "images/ed287021dd.jpg",
+   "detail": "Dutch Civic Ribbon"
+  },
+  {
+   "article": "RS-003",
+   "name": "Ribbon-Bar Rosette — Order of Orange-Nassau",
+   "slug": "ribbon-bar-rosette-order-of-orange-nassau",
+   "section": "rosettes",
+   "category": "ribbon-bar-rosettes",
+   "cat_id": "ribbon-bar",
+   "image": "images/6ed9c4fd77.jpg",
+   "detail": "Order of Orange-Nassau"
+  },
+  {
+   "article": "RS-004",
+   "name": "Ribbon-Bar Rosette — Green & White Stripe, Gold Bar",
+   "slug": "ribbon-bar-rosette-green-and-white-stripe-gold-bar",
+   "section": "rosettes",
+   "category": "ribbon-bar-rosettes",
+   "cat_id": "ribbon-bar",
+   "image": "images/5d43ec9aad.jpg",
+   "detail": "Green & White Stripe, Gold Bar"
+  },
+  {
+   "article": "RS-005",
+   "name": "Ribbon-Bar Rosette — Magenta, Gold & White Stripe",
+   "slug": "ribbon-bar-rosette-magenta-gold-and-white-stripe",
+   "section": "rosettes",
+   "category": "ribbon-bar-rosettes",
+   "cat_id": "ribbon-bar",
+   "image": "images/0d5c4c2757.jpg",
+   "detail": "Magenta, Gold & White Stripe"
+  },
+  {
+   "article": "RS-006",
+   "name": "Lapel Rosette — Spanish Military",
+   "slug": "lapel-rosette-spanish-military",
+   "section": "rosettes",
+   "category": "lapel-pin-rosettes",
+   "cat_id": "lapel-pin",
+   "image": "images/3bc663b1d6.jpg",
+   "detail": "Spanish Military"
+  },
+  {
+   "article": "RS-007",
+   "name": "Lapel Rosette — Ethiopian / Bolivian",
+   "slug": "lapel-rosette-ethiopian-bolivian",
+   "section": "rosettes",
+   "category": "lapel-pin-rosettes",
+   "cat_id": "lapel-pin",
+   "image": "images/563005076c.jpg",
+   "detail": "Ethiopian / Bolivian"
+  },
+  {
+   "article": "RS-008",
+   "name": "Lapel Rosette — British Commonwealth",
+   "slug": "lapel-rosette-british-commonwealth",
+   "section": "rosettes",
+   "category": "lapel-pin-rosettes",
+   "cat_id": "lapel-pin",
+   "image": "images/42c74bbfda.jpg",
+   "detail": "British Commonwealth"
+  },
+  {
+   "article": "RS-009",
+   "name": "Lapel Rosette — European Civic",
+   "slug": "lapel-rosette-european-civic",
+   "section": "rosettes",
+   "category": "lapel-pin-rosettes",
+   "cat_id": "lapel-pin",
+   "image": "images/0457e7a8c5.jpg",
+   "detail": "European Civic"
+  },
+  {
+   "article": "RS-010",
+   "name": "Lapel Rosette — Military / Fraternal",
+   "slug": "lapel-rosette-military-fraternal",
+   "section": "rosettes",
+   "category": "lapel-pin-rosettes",
+   "cat_id": "lapel-pin",
+   "image": "images/376a744e4d.jpg",
+   "detail": "Military / Fraternal"
+  },
+  {
+   "article": "RS-011",
+   "name": "Classic Rosette — Order of Christ",
+   "slug": "classic-rosette-order-of-christ",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/d30e2b1014.jpg",
+   "detail": "Order of Christ"
+  },
+  {
+   "article": "RS-012",
+   "name": "Classic Rosette — Civic / Municipal",
+   "slug": "classic-rosette-civic-municipal",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/3b2aebb16c.jpg",
+   "detail": "Civic / Municipal"
+  },
+  {
+   "article": "RS-013",
+   "name": "Classic Rosette — Military / Mourning",
+   "slug": "classic-rosette-military-mourning",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/55baf05a7f.jpg",
+   "detail": "Military / Mourning"
+  },
+  {
+   "article": "RS-014",
+   "name": "Classic Rosette — Masonic Chapter",
+   "slug": "classic-rosette-masonic-chapter",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/7a54eb8be3.jpg",
+   "detail": "Masonic Chapter"
+  },
+  {
+   "article": "RS-015",
+   "name": "Ribbon-Strap Rosette",
+   "slug": "ribbon-strap-rosette",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/3aa5a85c52.jpg",
+   "detail": "Order of Merit"
+  },
+  {
+   "article": "RS-016",
+   "name": "Classic Rosette — Fraternal Chapter",
+   "slug": "classic-rosette-fraternal-chapter",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/95f1cc056b.jpg",
+   "detail": "Fraternal Chapter"
+  },
+  {
+   "article": "RS-017",
+   "name": "Classic Rosette — Grand Officer Civic",
+   "slug": "classic-rosette-grand-officer-civic",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/025334a035.jpg",
+   "detail": "Grand Officer Civic"
+  },
+  {
+   "article": "RS-018",
+   "name": "Classic Rosette — Decorative / Custom",
+   "slug": "classic-rosette-decorative-custom",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/3610775924.jpg",
+   "detail": "Decorative / Custom"
+  },
+  {
+   "article": "RS-019",
+   "name": "Lapel Rosette — Fraternal / Club",
+   "slug": "lapel-rosette-fraternal-club",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/261cf7e57b.jpg",
+   "detail": "Fraternal / Club"
+  },
+  {
+   "article": "RS-020",
+   "name": "Classic Rosette — Irish / Civic",
+   "slug": "classic-rosette-irish-civic",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/358c4073f9.jpg",
+   "detail": "Irish / Civic"
+  },
+  {
+   "article": "RS-021",
+   "name": "Rosette — Knights Templar",
+   "slug": "rosette-knights-templar",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/507c842301.jpg",
+   "detail": "Knights Templar"
+  },
+  {
+   "article": "RS-022",
+   "name": "Rosette — Order of Holy Sepulchre",
+   "slug": "rosette-order-of-holy-sepulchre",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/9196525815.jpg",
+   "detail": "Order of Holy Sepulchre"
+  },
+  {
+   "article": "RS-023",
+   "name": "Rosette — Grand Cross / OBE Style",
+   "slug": "rosette-grand-cross-obe-style",
+   "section": "rosettes",
+   "category": "classic-pleated-rosettes",
+   "cat_id": "classic",
+   "image": "images/174320b84d.jpg",
+   "detail": "Grand Cross / OBE Style"
+  }
+ ]
+}
