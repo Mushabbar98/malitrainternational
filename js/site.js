@@ -76,7 +76,7 @@
     var list = load(), found = null;
     list.forEach(function (x) { if (x.art === it.art) found = x; });
     if (found) found.qty = (parseInt(found.qty, 10) || 1) + (it.qty || 1);
-    else list.push({ art: it.art, name: it.name, img: it.img, url: it.url, qty: it.qty || 1, note: '' });
+    else list.push({ art: it.art, name: it.name, img: it.img, url: it.url, qty: it.qty || 1, note: it.note || '' });
     save(list);
   }
 
@@ -125,6 +125,41 @@
       done(nm, im ? im.getAttribute('src') : '', link ? link.getAttribute('href') : '');
     }
   });
+
+  window.MalitraQuote = { add: function (it) { addItem(it); toast('Added to quote list: ' + it.name); } };
+
+  /* ---------- WhatsApp links with a prepared message ---------- */
+  $$('[data-wa]').forEach(function (a) {
+    if (!isPlaceholder(C.whatsapp)) a.href = 'https://wa.me/' + digits(C.whatsapp).replace('+', '') + '?text=' + encodeURIComponent(a.getAttribute('data-wa'));
+  });
+
+  /* ---------- product search ---------- */
+  var dlg = $('#search-dlg'), sq = $('#sd-q'), sr = $('#sd-r'), IDX = null;
+  function norm(s) { return s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function show() {
+    if (!IDX) return;
+    var w = norm(sq.value).split(/[^a-z0-9]+/).filter(Boolean);
+    sr.textContent = '';
+    if (!w.length) return;
+    var hit = IDX.filter(function (x) { return w.every(function (t) { return x.s.indexOf(t.replace(/(.{3,})s$/, '$1')) > -1; }); });
+    hit.sort(function (a, b) { return (a.a ? 1 : 0) - (b.a ? 1 : 0); });
+    if (!hit.length) { var p = document.createElement('p'); p.textContent = 'No match. We make custom items too, so send us a photo of what you need.'; sr.appendChild(p); return; }
+    hit.slice(0, 24).forEach(function (x) {
+      var a = document.createElement('a'); a.href = x.u;
+      var im = document.createElement('img'); im.src = x.i; im.alt = '';
+      var t = document.createElement('span'), b = document.createElement('b'), k = document.createElement('small');
+      b.textContent = x.n; k.textContent = x.k + (x.a ? ' \u00b7 ' + x.a : ''); t.appendChild(b); t.appendChild(k); a.appendChild(im); a.appendChild(t); sr.appendChild(a);
+    });
+  }
+  if (dlg && dlg.showModal) {
+    $$('[data-search]').forEach(function (b) { b.addEventListener('click', function () {
+      dlg.showModal(); sq.focus();
+      if (!IDX) fetch('/data/search.json').then(function (r) { return r.json(); }).then(function (d) { d.forEach(function (x) { x.s = norm([x.a, x.n, x.k, x.d].join(' ')); }); IDX = d; show(); });
+    }); });
+    sq.addEventListener('input', show);
+    sq.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var f = $('a', sr); if (f) location.href = f.href; } });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  } else { $$('[data-search]').forEach(function (b) { b.hidden = true; }); }
 
   /* ---------- quote form ---------- */
   var form = $('#quote-form');

@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /quote/
 
 Sitemap: https://www.malitrainternational.com/sitemap.xml
